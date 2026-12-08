@@ -53,6 +53,66 @@ Columns: model, company, region, released, context_tokens, input and output pric
 
 Standard rates only. Caching, batch, off-peak and long-prompt rates are in the data files. Always confirm on the company's own page before you commit to a price.
 
+## Fields
+
+| Field | What it means |
+|---|---|
+| `model` | Model name |
+| `company` | The lab that makes it |
+| `region` | US, China or Europe |
+| `released` | Release date, as YYYY-MM-DD where known |
+| `context_tokens` | Context window in tokens |
+| `input_usd_per_million` | Standard input price |
+| `output_usd_per_million` | Standard output price |
+| `open_weights` | true if the weights are published |
+| `cached_input_usd_per_million` | Price for cached input, where the lab publishes one |
+| `batch_discount` | Batch API discount, where offered |
+| `long_prompt_pricing` | Higher rate for long prompts, where one applies |
+| `off_peak` | Off-peak discount, where one applies |
+| `source_url` | The page we check the price against: the lab’s own, or OpenRouter for Tencent and Kimi |
+| `last_verified` | The date we last checked the price |
+
+## Load it in code
+
+Python (pandas):
+
+```python
+import pandas as pd
+prices = pd.read_csv("https://compareaibots.com/data/ai-model-prices.csv")
+print(prices.sort_values("output_usd_per_million").head())
+```
+
+JavaScript:
+
+```js
+const res = await fetch("https://compareaibots.com/data/ai-model-prices.json");
+const { models } = await res.json();
+```
+
+## Sources and updates
+
+Every row has a `source_url`: the company's own pricing page, or OpenRouter for Tencent and Moonshot, whose own price pages are hard to reach outside China. Prices are rechecked at least weekly and soon after a company announces a change; `last_verified` shows the date of the last check.
+
+| Company | Pricing page |
+|---|---|
+| Alibaba | https://www.alibabacloud.com/help/en/model-studio/model-pricing |
+| Amazon | https://aws.amazon.com/ergo/pricing/ |
+| Anthropic | https://claude.com/pricing |
+| ByteDance | https://docs.byteplus.com/docs/en/modelark/model-pricing.md |
+| DeepSeek | https://api-docs.deepseek.com/quick_start/pricing |
+| Google | https://cloud.google.com/vertex-ai/generative-ai/pricing |
+| Meta | https://dev.meta.ai/docs/pricing-rate-limits |
+| MiniMax | https://platform.minimax.io/docs/guides/pricing |
+| Mistral | https://docs.mistral.ai/getting-started/models/models_overview/ |
+| Moonshot | https://openrouter.ai/moonshotai/kimi-k3.1-pro |
+| OpenAI | https://developers.openai.com/api/docs/pricing |
+| Tencent | https://openrouter.ai/tencent |
+| Xiaomi | https://mimo.mi.com/docs/en-US/price/pay-as-you-go |
+| Zhipu | https://docs.z.ai/guides/overview/pricing |
+| xAI | https://docs.grok.com/developers/pricing |
+
+Spotted a wrong or outdated price? [Open an issue](https://github.com/tiennelabs/ai-model-prices/issues) with a link to the official page.
+
 ## Using the data
 
-The prices are facts taken from the companies' own pricing pages (OpenRouter for Tencent and Moonshot). They're free to use, including commercially; a link back to [compareaibots.com](https://compareaibots.com/) is appreciated.
+The prices are facts taken from the companies' own pricing pages. They're free to use, including commercially; a link back to [compareaibots.com](https://compareaibots.com/) is appreciated. To cite it: "AI model API prices, compareaibots.com, December 8, 2026."
