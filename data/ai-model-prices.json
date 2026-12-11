@@ -1,6 +1,6 @@
 {
  "source": "https://compareaibots.com/",
- "updated": "2026-12-08",
+ "updated": "2026-12-11",
  "currency": "USD",
  "unit": "per million tokens",
  "terms": "Prices come from each company's own public pricing pages, or for a few models (Tencent and Kimi) from OpenRouter, where those companies sell them. Each row's source_url shows the exact source. Free to use; a credit and a link to https://compareaibots.com/ai-pricing-data/ is appreciated.",
@@ -19,7 +19,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://openrouter.ai/tencent",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Muse Ember 1.1",
@@ -35,7 +35,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://dev.meta.ai/docs/pricing-rate-limits",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Qwen4-35B-A3B",
@@ -51,7 +51,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "GPT-6 Luna",
@@ -67,7 +67,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://developers.openai.com/api/docs/pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Claude Haiku 5.5",
@@ -83,7 +83,7 @@
    "long_prompt_pricing": "0.5/2.5 for prompts over 100K tokens",
    "off_peak": "",
    "source_url": "https://claude.com/pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Muse Ember 1.0",
@@ -99,7 +99,7 @@
    "long_prompt_pricing": "0.3/1.5 for prompts over 200K tokens",
    "off_peak": "",
    "source_url": "https://dev.meta.ai/docs/pricing-rate-limits",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Hy3",
@@ -115,7 +115,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://openrouter.ai/tencent",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "MiMo-v2.6 Pro",
@@ -131,7 +131,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://mimo.mi.com/docs/en-US/price/pay-as-you-go",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "DeepSeek V4.1 Flash",
@@ -147,7 +147,7 @@
    "long_prompt_pricing": "",
    "off_peak": "50% off outside peak hours",
    "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "MiniMax M3",
@@ -163,7 +163,7 @@
    "long_prompt_pricing": "0.6/2.4 for prompts over 512K tokens",
    "off_peak": "",
    "source_url": "https://platform.minimax.io/docs/guides/pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Mistral Large 4",
@@ -179,7 +179,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://docs.mistral.ai/getting-started/models/models_overview/",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Hy4",
@@ -195,7 +195,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://openrouter.ai/tencent",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Doubao Seed 2.0 Pro",
@@ -211,7 +211,7 @@
    "long_prompt_pricing": "1/6 for prompts over 128K tokens",
    "off_peak": "",
    "source_url": "https://docs.byteplus.com/docs/en/modelark/model-pricing.md",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Amazon Ergo",
@@ -227,7 +227,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://aws.amazon.com/ergo/pricing/",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "MiniMax M4",
@@ -243,7 +243,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://platform.minimax.io/docs/guides/pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "DeepSeek V4 Pro",
@@ -259,7 +259,7 @@
    "long_prompt_pricing": "",
    "off_peak": "50% off outside peak hours",
    "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Muse Spark 1.3",
@@ -275,7 +275,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://dev.meta.ai/docs/pricing-rate-limits",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "GLM-5.4",
@@ -291,7 +291,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://docs.z.ai/guides/overview/pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "GLM-5.3",
@@ -307,7 +307,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://docs.z.ai/guides/overview/pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Qwen4 Max",
@@ -323,7 +323,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "GPT-6.1 Terra",
@@ -339,7 +339,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://developers.openai.com/api/docs/pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Grok 4.7",
@@ -355,7 +355,7 @@
    "long_prompt_pricing": "4/12 for prompts of 200K tokens or more",
    "off_peak": "",
    "source_url": "https://docs.grok.com/developers/pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Gemini 4 Hydrogen",
@@ -371,7 +371,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Mistral Medium 3.5",
@@ -387,7 +387,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://docs.mistral.ai/getting-started/models/models_overview/",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "GPT-6.2 Sol",
@@ -403,7 +403,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://developers.openai.com/api/docs/pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Claude Sonnet 5.5",
@@ -419,7 +419,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://claude.com/pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Kimi K3.1 Pro",
@@ -435,7 +435,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Gemini 4 Neon",
@@ -451,7 +451,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Claude Opus 5.5",
@@ -467,7 +467,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://claude.com/pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Gemini 4 Carbon",
@@ -483,7 +483,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Gemini 4 Argon",
@@ -499,7 +499,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Muse Wonder",
@@ -515,7 +515,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://dev.meta.ai/docs/pricing-rate-limits",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "GPT-6.2 Astra",
@@ -531,7 +531,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://developers.openai.com/api/docs/pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   },
   {
    "model": "Claude Fable 5.2",
@@ -547,7 +547,7 @@
    "long_prompt_pricing": "",
    "off_peak": "",
    "source_url": "https://claude.com/pricing",
-   "last_verified": "2026-12-08"
+   "last_verified": "2026-12-11"
   }
  ]
 }
