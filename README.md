@@ -1,6 +1,6 @@
 # AI model API prices
 
-Standard API prices for 35 AI models from 15 labs, in US dollars per million tokens, checked against each company's official pricing page. Last verified **December 13, 2026**.
+Standard API prices for 35 AI models from 15 labs, in US dollars per million tokens, checked against each company's official pricing page. Last verified **December 16, 2026**.
 
 Maintained by [compareaibots.com](https://compareaibots.com/), where you'll also find a [cost calculator](https://compareaibots.com/ai-cost-calculator/), [price change log](https://compareaibots.com/ai-price-changes/) ([RSS](https://compareaibots.com/ai-price-changes/feed.xml)) and per-model pricing pages.
 
@@ -116,4 +116,4 @@ Spotted a wrong or outdated price? [Open an issue](https://github.com/tiennelabs
 
 ## Using the data
 
-The prices are facts taken from the companies' own pricing pages. They're free to use, including commercially; a link back to [compareaibots.com](https://compareaibots.com/) is appreciated. To cite it: "AI model API prices, compareaibots.com, December 13, 2026."
+The prices are facts taken from the companies' own pricing pages. They're free to use, including commercially; a link back to [compareaibots.com](https://compareaibots.com/) is appreciated. To cite it: "AI model API prices, compareaibots.com, December 16, 2026."
