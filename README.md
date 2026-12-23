@@ -1,6 +1,6 @@
 # AI model API prices
 
-Standard API prices for 35 AI models from 15 labs, in US dollars per million tokens, checked against each company's official pricing page. Last verified **December 16, 2026**.
+Standard API prices for 40 AI models from 15 labs, in US dollars per million tokens, checked against each company's official pricing page. Last verified **December 23, 2026**.
 
 Maintained by [compareaibots.com](https://compareaibots.com/), where you'll also find a [cost calculator](https://compareaibots.com/ai-cost-calculator/), [price change log](https://compareaibots.com/ai-price-changes/) ([RSS](https://compareaibots.com/ai-price-changes/feed.xml)) and per-model pricing pages.
 
@@ -17,13 +17,15 @@ Columns: model, company, region, released, context_tokens, input and output pric
 | Model | Company | Input $/1M | Output $/1M | Context | Open weights |
 |---|---|---|---|---|---|
 | Hy4 Flash | Tencent | $0.07 | $0.281 | 1.05M | Yes |
+| Mistral 5 Nano | Mistral | $0.105 | $0.30 | 1M | Yes |
 | Muse Ember 1.1 | Meta | $0.07 | $0.35 | 1M | No |
 | Qwen4-35B-A3B | Alibaba | $0.06 | $0.36 | 1M | Yes |
 | GPT-6 Luna | OpenAI | $0.10 | $0.50 | 1.05M | No |
 | Claude Haiku 5.5 | Anthropic | $0.10 | $0.50 | 1M | No |
 | Muse Ember 1.0 | Meta | $0.10 | $0.50 | 1M | No |
 | Hy3 | Tencent | $0.132 | $0.528 | 256K | Yes |
-| MiMo-v2.6 Pro | Xiaomi | $0.435 | $0.87 | 1M | No |
+| Mistral 5 Flash | Mistral | $0.21 | $0.60 | 1M | Yes |
+| MiMo-v2.6 Pro | Xiaomi | $0.435 | $0.87 | 1M | Yes |
 | DeepSeek V4.1 Flash | DeepSeek | $0.30 | $1.20 | 1M | Yes |
 | MiniMax M3 | MiniMax | $0.30 | $1.20 | 1M | Yes |
 | Mistral Large 4 | Mistral | $0.70 | $2.10 | 1M | Yes |
@@ -38,12 +40,15 @@ Columns: model, company, region, released, context_tokens, input and output pric
 | Qwen4 Max | Alibaba | $1.50 | $4.50 | 1M | No |
 | GPT-6.1 Terra | OpenAI | $1.00 | $5.00 | 1.05M | No |
 | Grok 4.7 | xAI | $2.00 | $6.00 | 500K | No |
+| Gemini Helium | Google | $1.50 | $7.50 | 1.05M | No |
 | Gemini 4 Hydrogen | Google | $1.50 | $7.50 | 1.05M | No |
 | Mistral Medium 3.5 | Mistral | $1.50 | $7.50 | 256K | Yes |
 | GPT-6.2 Sol | OpenAI | $2.00 | $10.00 | 1.05M | No |
+| Claude Sonnet 5.6 | Anthropic | $2.00 | $10.00 | 1M | No |
 | Claude Sonnet 5.5 | Anthropic | $2.00 | $10.00 | 1M | No |
 | Kimi K3.1 Pro | Moonshot | $2.00 | $10.00 | 1M | Yes |
 | Gemini 4 Neon | Google | $3.00 | $15.00 | 1.05M | No |
+| Claude Opus 5.6 | Anthropic | $4.00 | $20.00 | 1M | No |
 | Claude Opus 5.5 | Anthropic | $4.00 | $20.00 | 1M | No |
 | Gemini 4 Carbon | Google | $4.00 | $20.00 | 1.05M | No |
 | Gemini 4 Argon | Google | $4.00 | $20.00 | 1.05M | No |
@@ -70,7 +75,7 @@ Standard rates only. Caching, batch, off-peak and long-prompt rates are in the d
 | `batch_discount` | Batch API discount, where offered |
 | `long_prompt_pricing` | Higher rate for long prompts, where one applies |
 | `off_peak` | Off-peak discount, where one applies |
-| `source_url` | The page we check the price against: the lab’s own, or OpenRouter for Tencent and Kimi |
+| `source_url` | The page we check the price against: the lab’s own, or OpenRouter for Kimi |
 | `last_verified` | The date we last checked the price |
 
 ## Load it in code
@@ -92,7 +97,7 @@ const { models } = await res.json();
 
 ## Sources and updates
 
-Every row has a `source_url`: the company's own pricing page, or OpenRouter for Tencent and Moonshot, whose own price pages are hard to reach outside China. Prices are rechecked at least weekly and soon after a company announces a change; `last_verified` shows the date of the last check.
+Every row has a `source_url`: the company's own pricing page, or OpenRouter for Moonshot. Prices are checked daily and updated when a company announces a change; `last_verified` shows the date of the last check.
 
 | Company | Pricing page |
 |---|---|
@@ -101,13 +106,13 @@ Every row has a `source_url`: the company's own pricing page, or OpenRouter for 
 | Anthropic | https://claude.com/pricing |
 | ByteDance | https://docs.byteplus.com/docs/en/modelark/model-pricing.md |
 | DeepSeek | https://api-docs.deepseek.com/quick_start/pricing |
-| Google | https://cloud.google.com/vertex-ai/generative-ai/pricing |
+| Google | https://aistudio.google.com/docs/pricing |
 | Meta | https://dev.meta.ai/docs/pricing-rate-limits |
 | MiniMax | https://platform.minimax.io/docs/guides/pricing |
-| Mistral | https://docs.mistral.ai/getting-started/models/models_overview/ |
+| Mistral | https://docs.mistral.ai/inference/pricing |
 | Moonshot | https://openrouter.ai/moonshotai/kimi-k3.1-pro |
 | OpenAI | https://developers.openai.com/api/docs/pricing |
-| Tencent | https://openrouter.ai/tencent |
+| Tencent | https://www.tencentcloud.com/document/product/1300/78937 |
 | Xiaomi | https://mimo.mi.com/docs/en-US/price/pay-as-you-go |
 | Zhipu | https://docs.z.ai/guides/overview/pricing |
 | xAI | https://docs.grok.com/developers/pricing |
@@ -116,4 +121,4 @@ Spotted a wrong or outdated price? [Open an issue](https://github.com/tiennelabs
 
 ## Using the data
 
-The prices are facts taken from the companies' own pricing pages. They're free to use, including commercially; a link back to [compareaibots.com](https://compareaibots.com/) is appreciated. To cite it: "AI model API prices, compareaibots.com, December 16, 2026."
+The prices are facts taken from the companies' own pricing pages. They're free to use, including commercially; a link back to [compareaibots.com](https://compareaibots.com/) is appreciated. To cite it: "AI model API prices, compareaibots.com, December 23, 2026."
