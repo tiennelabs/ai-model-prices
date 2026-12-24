@@ -1,6 +1,6 @@
 # AI model API prices
 
-Standard API prices for 40 AI models from 15 labs, in US dollars per million tokens, checked against each company's official pricing page. Last verified **December 23, 2026**.
+Standard API prices for 41 AI models from 15 labs, in US dollars per million tokens, checked against each company's official pricing page. Last verified **December 24, 2026**.
 
 Maintained by [compareaibots.com](https://compareaibots.com/), where you'll also find a [cost calculator](https://compareaibots.com/ai-cost-calculator/), [price change log](https://compareaibots.com/ai-price-changes/) ([RSS](https://compareaibots.com/ai-price-changes/feed.xml)) and per-model pricing pages.
 
@@ -16,6 +16,7 @@ Columns: model, company, region, released, context_tokens, input and output pric
 
 | Model | Company | Input $/1M | Output $/1M | Context | Open weights |
 |---|---|---|---|---|---|
+| Hy4.1 Flash | Tencent | $0.07 | $0.281 | 1.05M | Yes |
 | Hy4 Flash | Tencent | $0.07 | $0.281 | 1.05M | Yes |
 | Mistral 5 Nano | Mistral | $0.105 | $0.30 | 1M | Yes |
 | Muse Ember 1.1 | Meta | $0.07 | $0.35 | 1M | No |
@@ -112,7 +113,7 @@ Every row has a `source_url`: the company's own pricing page, or OpenRouter for 
 | Mistral | https://docs.mistral.ai/inference/pricing |
 | Moonshot | https://openrouter.ai/moonshotai/kimi-k3.1-pro |
 | OpenAI | https://developers.openai.com/api/docs/pricing |
-| Tencent | https://www.tencentcloud.com/document/product/1300/78937 |
+| Tencent | https://openrouter.ai/tencent/hy4.1-flash |
 | Xiaomi | https://mimo.mi.com/docs/en-US/price/pay-as-you-go |
 | Zhipu | https://docs.z.ai/guides/overview/pricing |
 | xAI | https://docs.grok.com/developers/pricing |
@@ -121,4 +122,4 @@ Spotted a wrong or outdated price? [Open an issue](https://github.com/tiennelabs
 
 ## Using the data
 
-The prices are facts taken from the companies' own pricing pages. They're free to use, including commercially; a link back to [compareaibots.com](https://compareaibots.com/) is appreciated. To cite it: "AI model API prices, compareaibots.com, December 23, 2026."
+The prices are facts taken from the companies' own pricing pages. They're free to use, including commercially; a link back to [compareaibots.com](https://compareaibots.com/) is appreciated. To cite it: "AI model API prices, compareaibots.com, December 24, 2026."
